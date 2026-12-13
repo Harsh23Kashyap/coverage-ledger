@@ -1,0 +1,14 @@
+[
+  {
+    "file": "evaluated.json",
+    "bytes": 3464656,
+    "sha256": "b12d0bede1c7a5a4d1e25c17e9739bf75bb570e2bea6de057ed312273586a10e",
+    "first_equals_fresh": true
+  },
+  {
+    "file": "summary.json",
+    "bytes": 365,
+    "sha256": "56b56f94343097b363f98af1bd32ac1db34d5de5ec50492b24abe19daa26b311",
+    "first_equals_fresh": true
+  }
+]

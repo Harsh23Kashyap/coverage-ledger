@@ -1,0 +1,35 @@
+{
+  "label": "posthoc descriptive decomposition; original primary certificates unchanged",
+  "by_group": {
+    "all": {
+      "bundles_with_multiple_orderings": 25,
+      "bundles": 96
+    },
+    "G1": {
+      "bundles_with_multiple_orderings": 89,
+      "bundles": 96
+    },
+    "G2": {
+      "bundles_with_multiple_orderings": 0,
+      "bundles": 96
+    }
+  },
+  "one_factor_slices": {
+    "normalization": {
+      "slices": 1728,
+      "multiple_orderings": 252
+    },
+    "policy": {
+      "slices": 1728,
+      "multiple_orderings": 506
+    },
+    "aggregation": {
+      "slices": 2592,
+      "multiple_orderings": 0
+    },
+    "group": {
+      "slices": 1728,
+      "multiple_orderings": 1170
+    }
+  }
+}
